@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#C#",
+    "###"
+  ],
+  "key": {
+    "#": "#minecraft:terracotta",
+    "C": "minecraft:cyan_dye"
+  },
+  "group": "recolor_terracotta",
+  "result": {
+    "id": "minecraft:cyan_terracotta",
+    "count": 8
+  }
+}

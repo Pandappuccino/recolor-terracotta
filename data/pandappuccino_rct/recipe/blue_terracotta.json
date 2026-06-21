@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#B#",
+    "###"
+  ],
+  "key": {
+    "#": "#minecraft:terracotta",
+    "B": "minecraft:blue_dye"
+  },
+  "group": "recolor_terracotta",
+  "result": {
+    "id": "minecraft:blue_terracotta",
+    "count": 8
+  }
+}

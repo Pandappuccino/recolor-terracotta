@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "###",
+    "#O#",
+    "###"
+  ],
+  "key": {
+    "#": "#minecraft:terracotta",
+    "O": "minecraft:orange_dye"
+  },
+  "group": "recolor_terracotta",
+  "result": {
+    "id": "minecraft:orange_terracotta",
+    "count": 8
+  }
+}
